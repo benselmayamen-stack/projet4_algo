@@ -1,0 +1,25 @@
+ALGORITHM checkpoint
+VAR
+    st := STRING
+    nw , nc , nv := INTEGER
+    
+    BEGIN
+    REPEAT
+    nc := 0
+    nv ;= 0
+    nw := 1
+    READ( st )
+    UNTIL (st[-1]=="." )
+    For i FROM 0 TO length(st)-1
+    STEP 1 DO
+    IF (st[i]==" ") THEN   
+    nw := nw+1
+    ELSE IF (st[i]==("a"||"i"||"o"||"u"||"e"||"a"||"i"||"o"||"e"  ))THAN
+    nv := nv+1
+    
+    END_IF    
+    END_FOR
+     WRITE("Number of characters = ", nc)
+    WRITE("Number of words = ", nw)
+    WRITE("Number of vowels = ", nv)x
+END
